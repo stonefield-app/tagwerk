@@ -1,0 +1,11 @@
+/* Buttons only this page has: amber is the one to press, grey the other (brand.md). */
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0; }
+button { font: 600 17px/1 "Work Sans", sans-serif; border-radius: 12px; padding: 14px 22px; border: 1px solid var(--line);
+         background: var(--card); color: var(--ink); cursor: pointer; }
+button.primary { background: var(--amber); border-color: var(--amber); color: #141416; }
+button:disabled { opacity: .5; cursor: default; }
+.apps li { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.error { color: #e5484d; }
+input { font: 17px "Work Sans", sans-serif; width: 100%; max-width: 360px; padding: 12px 14px; border-radius: 12px;
+        border: 1px solid var(--line); background: var(--card); color: var(--ink); }
+[hidden] { display: none !important; }
